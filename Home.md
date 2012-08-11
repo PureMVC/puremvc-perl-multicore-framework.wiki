@@ -3,7 +3,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 
 * [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/Perl/perldoc_mc&desc=PureMVC%20API%20Docs:%20PureMVC%20MultiCore%20for%20Perl)
 * [Discussion](http://forums.puremvc.org/index.php?board=92.0)
-* [Live Unit Test Runner](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/Perl/unit_tests_mc/TestRunner.swf&desc=PureMVC%20Unit%20Tests:%20PureMVC%20MultiCore%20for%20Perl)
+* [Live Unit Test Runner](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/Perl/unit_tests_mc/TestRunner.swf&desc=Unit%20Tests:%20PureMVC%20MultiCore%20for%20Perl)
 
 ## Status
 Production - [Version 1.0](https://github.com/PureMVC/puremvc-perl-multicore-framework/blob/master/version.txt)
