@@ -1,5 +1,7 @@
 ## [PureMVC](http://puremvc.github.com/) Perl MultiCore Framework
-PureMVC is a lightweight framework for creating applications based upon the classic Model-View-Controller design meta-pattern. This is a Perl port of the AS3 reference implementation of the MultiCore Version. It supports modular programming through the use of Multiton Core actors. Unit tests are included in the project.
+PureMVC is a lightweight framework for creating applications based upon the classic Model-View-Controller design meta-pattern. This is a Perl port of the [AS3 reference implementation of the MultiCore Version](https://github.com/PureMVC/puremvc-as3-multicore-framework/wiki). It supports modular programming through the use of Multiton Core actors. 
+
+Unit tests are also included in this repository.
 
 * [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/Perl/perldoc_mc&desc=PureMVC%20API%20Docs:%20PureMVC%20MultiCore%20for%20Perl)
 * [Discussion](http://forums.puremvc.org/index.php?board=92.0)
