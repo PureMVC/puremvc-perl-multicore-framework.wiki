@@ -8,6 +8,9 @@ Unit tests are also included in this repository.
 * [Live Unit Test Runner](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/Perl/unit_tests_mc/TestRunner.swf&desc=Unit%20Tests:%20PureMVC%20MultiCore%20for%20Perl)
 * [Overview Presentation](http://puremvc.tv/#P002)
 
+## Utilities
+* [State Machine](https://github.com/PureMVC/puremvc-perl-util-statemachine/wiki)
+
 ## Status
 Production - [Version 1.0](https://github.com/PureMVC/puremvc-perl-multicore-framework/blob/master/VERSION)
 
